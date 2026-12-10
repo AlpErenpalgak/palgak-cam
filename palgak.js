@@ -1,4 +1,4 @@
-const FIREBASE_DB_URL = "https://ms124-kampanya-default-rtdb.europe-west1.firebasedatabase.app/palgak_cam_sistemi";
+const FIREBASE_DB_URL = "https://palgak-cam-db-default-rtdb.europe-west1.firebasedatabase.app/palgak_cam_sistemi";
 const YONETICI_SIFRE = "alp123";
 const OTURUM_KEY = "palgak_yonetici_oturum_v1";
 const MUSTERI_SIPARIS_KEY = "palgak_musteri_kodlar_v1";
